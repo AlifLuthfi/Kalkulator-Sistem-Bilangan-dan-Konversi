@@ -95,7 +95,7 @@ function calculate() {
 // ===== KONVERSI BANTU =====
 function decimalToBinary(number) {
     const integer = Math.floor(number);
-    const fraction = number - integer;
+    let fraction = number - integer;
     let hasil = integer.toString(2);
     if (fraction === 0) return hasil;
     hasil += ".";
@@ -110,7 +110,7 @@ function decimalToBinary(number) {
 
 function decimalToOctal(number) {
     const integer = Math.floor(number);
-    const fraction = number - integer;
+    let fraction = number - integer;
     let hasil = integer.toString(8);
     if (fraction === 0) return hasil;
     hasil += ".";
@@ -126,7 +126,7 @@ function decimalToOctal(number) {
 function decimalToHex(number) {
     const digit = "0123456789ABCDEF";
     const integer = Math.floor(number);
-    const fraction = number - integer;
+    let fraction = number - integer;
     let hasil = integer.toString(16).toUpperCase();
     if (fraction === 0) return hasil;
     hasil += ".";
