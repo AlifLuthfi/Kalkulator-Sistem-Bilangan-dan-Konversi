@@ -24,13 +24,7 @@ function convert() {
         return;
     }
 
-    let decimal;
-    switch (base) {
-        case 2:  decimal = binaryToDecimal(number); break;
-        case 8:  decimal = octalToDecimal(number); break;
-        case 10: decimal = parseFloat(number); break;
-        case 16: decimal = hexToDecimal(number); break;
-    }
+    const decimal = parseFloatBase(number, base);
 
     if (isNaN(decimal)) {
         alert("Input tidak valid!");
